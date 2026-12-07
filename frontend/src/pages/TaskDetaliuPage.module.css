@@ -1,0 +1,73 @@
+
+.backLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  margin-bottom: 12px;
+  color: #a48bdf;
+  text-decoration: none;
+  font-size: 0.9rem;
+  font-weight: 650;
+  transition: color 0.2s ease;
+}
+
+.backLink:hover {
+  color: #c2aff5;
+  text-decoration: none;
+}
+
+.backArrow {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 8px;
+  background: rgba(112, 81, 189, 0.18);
+  font-size: 1.15rem;
+  transition: transform 0.2s ease;
+}
+
+.backLink:hover .backArrow {
+  transform: translateX(-3px);
+}
+
+.actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 24px;
+  flex-wrap: wrap;
+}
+
+.editButton,
+.deleteButton {
+  padding: 11px 20px;
+  border-radius: 10px;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.editButton {
+  background: linear-gradient(135deg, #6044c9, #8060e8);
+  color: white;
+  border: none;
+}
+
+.editButton:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(120, 86, 232, 0.3);
+}
+
+.deleteButton {
+  background: transparent;
+  color: #f07179;
+  border: 1px solid rgba(240, 113, 121, 0.4);
+}
+
+.deleteButton:hover {
+  background: rgba(240, 113, 121, 0.12);
+  border-color: #f07179;
+  transform: translateY(-2px);
+}

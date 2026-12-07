@@ -1,0 +1,319 @@
+
+.shell {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: var(--bg);
+}
+
+/* HEADER */
+.header {
+  position: relative;
+  z-index: 1;
+  min-height: 198px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 28px 20px 24px;
+  color: #fff;
+
+  background: linear-gradient(
+    125deg,
+    #5d43c5 0%,
+    #7856e8 52%,
+    #9a7cf1 100%
+  );
+
+  box-shadow: 0 8px 28px rgba(71, 48, 153, 0.22);
+}
+
+/* CONTUL UTILIZATORULUI - STÂNGA */
+.accountActions {
+  position: absolute;
+  right: 28px;
+  top: 50%;
+  transform: translateY(-50%);
+
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 12px;
+}
+.user {
+  color: #fff;
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+.logout {
+  min-height: 40px;
+  padding: 8px 20px;
+
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 10px;
+
+  color: #30245f;
+  background: #fff;
+
+  font: inherit;
+  font-size: 0.9rem;
+  font-weight: 700;
+
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.logout:hover {
+  background: #eee9ff;
+  transform: translateY(-2px);
+}
+
+/* ELEMENTELE CENTRALE */
+.headerCenter {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+}
+
+/* BRAND */
+.brand {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  color: #fff;
+}
+
+.capIcon {
+  width: 42px;
+  height: 42px;
+  flex: 0 0 auto;
+
+  filter: drop-shadow(
+    0 3px 7px rgba(31, 18, 83, 0.25)
+  );
+}
+
+.brandName {
+  font-size: clamp(2rem, 4vw, 2.65rem);
+  line-height: 1;
+  font-weight: 850;
+  letter-spacing: -0.055em;
+
+  text-shadow: 0 2px 12px rgba(35, 18, 95, 0.2);
+}
+
+.brandName span {
+  color: #e6dcff;
+}
+
+/* DESCRIERE */
+.tagline {
+  margin: 10px 0 18px;
+  color: rgba(255, 255, 255, 0.88);
+  font-size: 0.98rem;
+  text-align: center;
+}
+
+/* NAVIGARE */
+.nav {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 0 auto;
+}
+
+.link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  min-height: 40px;
+  padding: 9px 17px;
+
+  border: 1px solid rgba(255, 255, 255, 0.24);
+  border-radius: 10px;
+
+  color: #f5f1ff;
+  background: rgba(31, 23, 69, 0.32);
+
+  text-decoration: none;
+  font-size: 0.92rem;
+  font-weight: 650;
+
+  transition:
+    background 0.2s ease,
+    transform 0.2s ease,
+    border-color 0.2s ease;
+}
+
+.link:hover,
+.link.active {
+  color: #fff;
+  background: rgba(255, 255, 255, 0.2);
+  border-color: rgba(255, 255, 255, 0.48);
+  transform: translateY(-1px);
+}
+
+/* CONȚINUT */
+.main {
+  width: 100%;
+  flex: 1;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+
+  padding: 28px 20px 36px;
+}
+
+/* FOOTER */
+.footer {
+  width: 100%;
+  min-height: 150px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  padding: 22px 16px;
+
+  background: var(--card);
+  border-top: 1px solid var(--border);
+}
+
+.footerLogo {
+  display: block;
+  width: 260px;
+  max-width: 85%;
+  height: auto;
+
+  object-fit: contain;
+  padding: 8px;
+
+  border-radius: 14px;
+  background: #f4f0ff;
+
+  transition: transform 0.25s ease;
+}
+
+.footerLogo:hover {
+  transform: translateY(-3px);
+}
+
+/* RESPONSIVE */
+@media (max-width: 650px) {
+  .header {
+    min-height: auto;
+    padding: 22px 14px;
+    flex-direction: column;
+    gap: 18px;
+  }
+
+  .headerCenter {
+    order: 1;
+  }
+
+  .accountActions {
+    position: static;
+    transform: none;
+    order: 2;
+
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+  .capIcon {
+    width: 35px;
+    height: 35px;
+  }
+
+  .tagline {
+    max-width: 300px;
+    margin: 9px auto 16px;
+    font-size: 0.88rem;
+  }
+
+  .nav {
+    gap: 8px;
+  }
+
+  .link,
+  .logout {
+    min-height: 38px;
+    padding: 8px 12px;
+    font-size: 0.84rem;
+  }
+
+  .main {
+    padding: 22px 14px 28px;
+  }
+
+  .footer {
+    min-height: 120px;
+  }
+
+  .footerLogo {
+    width: 210px;
+  }
+}
+
+/* INDICATOR MEMBRI ONLINE */
+.onlineIndicator {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+
+  margin-bottom: 12px;
+  padding: 7px 14px;
+
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 20px;
+
+  color: #fff;
+  background: rgba(31, 23, 69, 0.25);
+
+  font-size: 0.85rem;
+  font-weight: 650;
+}
+
+.onlineDot {
+  width: 9px;
+  height: 9px;
+  flex: 0 0 auto;
+
+  border-radius: 50%;
+  background: #65f59b;
+
+  box-shadow: 0 0 8px rgba(101, 245, 155, 0.8);
+}
+.onlineIndicator {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin-bottom: 12px;
+  padding: 7px 14px;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 20px;
+  color: #fff;
+  background: rgba(31, 23, 69, 0.25);
+  font-size: 0.85rem;
+  font-weight: 650;
+}
+
+.onlineDot {
+  width: 9px;
+  height: 9px;
+  flex: 0 0 auto;
+  border-radius: 50%;
+  background: #65f59b;
+  box-shadow: 0 0 8px rgba(101, 245, 155, 0.8);
+}

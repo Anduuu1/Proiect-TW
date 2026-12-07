@@ -1,0 +1,64 @@
+
+@baseUrl = http://localhost:3001
+
+### LOGIN ANA
+# @name loginAna
+POST {{baseUrl}}/auth/login
+Content-Type: application/json
+
+{
+  "email": "ana@unihub.local",
+  "parola": "parola123"
+}
+
+###
+
+### LOGIN BOGDAN
+# @name loginBogdan
+POST {{baseUrl}}/auth/login
+Content-Type: application/json
+
+{
+  "email": "bogdan@unihub.local",
+  "parola": "parola123"
+}
+
+###
+
+### ANA - LISTA ACTIVITATILOR
+GET {{baseUrl}}/activitati
+Authorization: Bearer {{loginAna.response.body.token}}
+
+###
+
+### BOGDAN - LISTA ACTIVITATILOR
+GET {{baseUrl}}/activitati
+Authorization: Bearer {{loginBogdan.response.body.token}}
+
+###
+
+### BOGDAN - INCEARCA SA CITEASCA ACTIVITATEA ANEI
+GET {{baseUrl}}/activitati/1
+Authorization: Bearer {{loginBogdan.response.body.token}}
+
+###
+
+### BOGDAN - INCEARCA SA MODIFICE ACTIVITATEA ANEI
+PATCH {{baseUrl}}/activitati/1
+Content-Type: application/json
+Authorization: Bearer {{loginBogdan.response.body.token}}
+
+{
+  "titlu": "Modificare neautorizata"
+}
+
+###
+
+### BOGDAN - INCEARCA SA STEARGA ACTIVITATEA ANEI
+DELETE {{baseUrl}}/activitati/1
+Authorization: Bearer {{loginBogdan.response.body.token}}
+
+###
+
+### FARA TOKEN - TREBUIE SA DEA 401
+GET {{baseUrl}}/activitati

@@ -1,0 +1,10 @@
+{
+  "resource": "activitati",
+  "title": "titlu",
+  "done": "gata",
+  "categories": "categorii",
+  "sample": {
+    "prioritate": "mare",
+    "categorie_id": 1
+  }
+}
