@@ -76,6 +76,7 @@ Create the root `.env` file using `.env.example` as a reference. Also create `ba
 | 8 | ChatGPT | Used for implementing React Router navigation, activity detail pages, shared layouts, About and Not Found pages, CSS Modules, preserving data-testid attributes, and testing routes and navigation. |
 | 9 | ChatGPT | Used for setting up a custom Node.js and Express backend, implementing the five REST API operations (GET, GET by ID, POST, PATCH, DELETE), server-side validation, CORS configuration, error handling, the `/health` endpoint, frontend integration, removing json-server, testing API requests using REST Client, and updating project documentation. |
 | 10 | ChatGPT | Used for configuring MariaDB with Docker Compose, creating the database schema and relationships, implementing the mysql2 connection pool, migrating REST endpoints from in-memory storage to parameterized SQL queries, adding category support, updating React forms and detail pages for full CRUD functionality, and testing data persistence after backend and container restarts. |
+| 11 | ChatGPT| Used for implementing user authentication and authorization, securely hashing passwords with bcrypt, creating registration and login endpoints, generating and verifying JWT tokens, protecting backend routes with authentication middleware, enforcing user-specific access to activities, storing JWT tokens on the frontend, attaching authorization headers to API requests, implementing protected frontend routes, and testing authentication and access restrictions. |
 
 ---
 
